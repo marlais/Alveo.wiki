@@ -1,6 +1,16 @@
 # Timeseries API
 The following methods are for working with timeseries
 
+[iBars](#ibars)  
+[iBarShift](#ibarshift)  
+[iClose](#iclose)  
+[iHigh](#ihigh)  
+[iHighest](#ihighest)  
+[iLow](#ilow)  
+[iLowest](#ilowest)  
+[iOpen](#iopen)  
+[iTime](#itime)  
+[iVolume](ivolume)  
 ## iBars
 Returns the number of bars on the specified chart.
 ```csharp

@@ -2,8 +2,8 @@
 
 ## Table of Contents
 
-### [Indicator API](../Indicator-API)
+### [Indicator API](https://github.com/marlais/Alveo/wiki/Indicator-API)
 The Indicator API provides one with the ability to use Technical Indicators. Referencing MACD, etc.
 
-### [TimeSeries API](../Timeseries-API)
+### [TimeSeries API](https://github.com/marlais/Alveo/wiki/Timeseries-API)
 The Time Series API provides access to receive information from a specific time series. Lowest value, Highest value, etc.

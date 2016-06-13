@@ -10,3 +10,6 @@ The Time Series API provides access to receive information from a specific time 
 
 ###[Array API](https://github.com/marlais/Alveo/wiki/Array-API)
 The Array API provides access to several different expanded array options. Copy, Dimension, Maximum, Minimum, etc.
+
+###[File API](https://github.com/marlais/Alveo/wiki/File-API)
+The File API allows access to several different file operations. Opening, Closing, and Reading a file, etc.

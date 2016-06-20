@@ -13,3 +13,12 @@ The Array API provides access to several different expanded array options. Copy,
 
 ###[File API](https://github.com/marlais/Alveo/wiki/File-API)
 The File API allows access to several different file operations. Opening, Closing, and Reading a file, etc.
+
+###[Account API](https://github.com/marlais/Alveo/wiki/Account-API)
+The Account API provides access to several different account options. Account name, number, profit, etc.
+
+###[Global Variable API](https://github.com/marlais/Alveo/wiki/Global-Variables-API)
+The GlobalVariable API provides several different types of information for global variables. Global variable name, total number of global variables, etc.
+
+###[Helper API](https://github.com/marlais/Alveo/wiki/Helper-API)
+The Helper API provides many different helper methods to use. Char to string, Information on time, etc.

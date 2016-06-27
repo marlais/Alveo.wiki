@@ -22,3 +22,6 @@ The GlobalVariable API provides several different types of information for globa
 
 ###[Helper API](https://github.com/marlais/Alveo/wiki/Helper-API)
 The Helper API provides many different helper methods to use. Char to string, Information on time, etc.
+
+###[Trading API](https://github.com/marlais/Alveo/wiki/Trading-API)
+The Trading API provides access to several different order operations. Opening and closing a position, retrieving order information, etc.

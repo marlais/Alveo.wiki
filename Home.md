@@ -25,3 +25,6 @@ The Helper API provides many different helper methods to use. Char to string, In
 
 ###[Trading API](https://github.com/marlais/Alveo/wiki/Trading-API)
 The Trading API provides access to several different order operations. Opening and closing a position, retrieving order information, etc.
+
+###[Constants API](https://github.com/marlais/Alveo/wiki/Constants-API)
+The Constants File provides access to a number of constants used by Alveo. Price, Market Info, Colors, etc.

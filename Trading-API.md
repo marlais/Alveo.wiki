@@ -23,7 +23,7 @@
 [OrderSymbol](#ordersymbol)  
 [OrderTakeProfit](#ordertakeprofit)  
 [OrderTicket](#orderticket)  
-[OrderType](#ordertype) 
+[OrderType](#ordertype)  
 [OrderStatus](#orderstatu)  
 
 ## OrderClose

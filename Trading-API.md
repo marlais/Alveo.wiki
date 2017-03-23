@@ -24,7 +24,7 @@
 [OrderTakeProfit](#ordertakeprofit)  
 [OrderTicket](#orderticket)  
 [OrderType](#ordertype)  
-[OrderStatus](#orderstatu)  
+[OrderStatus](#orderstatus)  
 
 ## OrderClose
 Closes open order

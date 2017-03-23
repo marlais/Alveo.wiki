@@ -23,7 +23,8 @@
 [OrderSymbol](#ordersymbol)  
 [OrderTakeProfit](#ordertakeprofit)  
 [OrderTicket](#orderticket)  
-[OrderType](#ordertype)  
+[OrderType](#ordertype) 
+[OrderStatus](#orderstatu)  
 
 ## OrderClose
 Closes open order
@@ -302,3 +303,23 @@ protected int OrderType()
 
 #### Note
 * The order must be previously selected by the OrderSelect() function.
+
+## OrderStatus
+Returns the status of the currently selected order
+```
+protected int OrdersStatus()
+```
+#### Returns
+* OrderStatus of the currently selected order. It can be any of the following values:
+  * Unknown = -1,
+  * PendingNew = 0,
+  * New = 1,
+  * Filled = 2,
+  * Processing = 3,
+  * Deleted = 32,
+  * Closed = 33,
+  * Rejected = 34
+
+#### Note
+* The order must be previously selected by the OrderSelect() function.
+

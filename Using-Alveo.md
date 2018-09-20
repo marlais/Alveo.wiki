@@ -6,7 +6,7 @@ Some Usage Instructions for the Alveo Platform.
 ### [Alveo Settings](https://github.com/marlais/Alveo/wiki/TBD)
 ### [Alveo Toolbars](https://github.com/marlais/Alveo/wiki/TBD)
 ### [Adding a New Chart](https://github.com/marlais/Alveo/wiki/TBD)
-### [Adding the Chart Timeframe](https://github.com/marlais/Alveo/wiki/TBD)
+### [Changing the Chart Timeframe](https://github.com/marlais/Alveo/wiki/TBD)
 ### [Defining Global Variables](https://github.com/marlais/Alveo/wiki/TBD)
 ### [Entering a new Market trade](https://github.com/marlais/Alveo/wiki/TBD)
 ### [Entering a new Buy Stop trade](https://github.com/marlais/Alveo/wiki/TBD)

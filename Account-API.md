@@ -26,7 +26,10 @@ protected double AccountBalance()
 * Balance value of the current account (the amount of money on the account)
 
 #### Example
-
+```cs
+double balance = AccountBalance();
+Print ("balance=" + balance.ToString("F2"));
+```
 
 ##
 ## AccountCredit

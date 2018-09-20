@@ -30,7 +30,7 @@ protected double AccountBalance()
 double balance = AccountBalance();
 Print ("balance=" + balance.ToString("F2"));
 ```
-**result in Alveo Log:**
+**result in Alveo Log:**   
 balance=10025.06.
 
 ##

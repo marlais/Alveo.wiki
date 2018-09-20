@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-### [Instructions and Tips](https://github.com/marlais/Alveo/wiki/Alveo-Application-Program-Interface-(API))   
+### [Alveo Application Program Interface (API)](https://github.com/marlais/Alveo/wiki/Alveo-Application-Program-Interface-(API))   
 Details about the Alveo coding interface functions.
 
 ### [Instructions and Tips](https://github.com/marlais/Alveo/wiki/Instructions-and-Tips-for-building-Expert-Advisors-and-Custom-Indicators-for-Alveo)

@@ -25,6 +25,8 @@ protected double AccountBalance()
 #### Returns
 * Balance value of the current account (the amount of money on the account)
 
+#### Example
+
 ## AccountCredit
 Returns credit value of the current account.
 ```cs

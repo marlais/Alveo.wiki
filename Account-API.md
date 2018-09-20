@@ -18,7 +18,7 @@ The Account API provides access to several different account options. Account na
 [AccountStopoutMode](#accountstopoutmode)  
 
 ## AccountBalance
-Returns balance value of the current account.
+Returns balance value of the current account in the account currency.
 ```cs
 protected double AccountBalance()
 ```

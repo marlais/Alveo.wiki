@@ -29,10 +29,9 @@ protected double AccountBalance()
 ```cs
 double balance = AccountBalance();
 Print ("balance=" + balance.ToString("F2"));
-
+```
 **result in Alveo Log:**
 balance=10025.06.
-```
 
 ##
 ## AccountCredit

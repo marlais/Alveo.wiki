@@ -13,5 +13,5 @@ There is 4 entry point where Alveo calls the Expert Advisor code:
    
    
 # Expert Advisor Class Constructor   
-The EA Class constructor is used to create and initialize the EA class variables to default values. Do Not call Alveo API functions in the EA Class constructor. The EA Class constructor is called by the Alveo Code Editor and the Chart object has not yet been created, so many of the Alveo functions may cause an Exception and the Code Editor Build process may get an Exception and lock up. Locate all EA variable initialization that requires Alveo function calls to the EA Init function instead.   
+The EA Class constructor is used to create and initialize the EA class variables to default values. Do Not call Alveo API functions in the EA Class constructor. The EA Class constructor is invoked by the Alveo Code Editor and the Chart object does not exist, so many of the Alveo functions will fail and the Code Editor Build process may get an Exception and lock up. Locate all EA variable initializations that require Alveo function calls to the EA Init function instead.   
 

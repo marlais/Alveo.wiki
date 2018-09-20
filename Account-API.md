@@ -27,6 +27,7 @@ protected double AccountBalance()
 
 #### Example
 
+
 ## AccountCredit
 Returns credit value of the current account.
 ```cs

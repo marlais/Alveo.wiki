@@ -26,7 +26,7 @@ The Helper API provides many different helper methods to use. Char to string, In
 ### [Trading API](https://github.com/marlais/Alveo/wiki/Trading-API)
 The Trading API provides access to several different order operations. Opening and closing a position, retrieving order information, etc.
 
-### [Predefined Variables - TBD]
+### [Predefined Variables - TBD](https://github.com/marlais/Alveo/wiki/Predefined-Variables---TBD)
 The variables available for use in scripts, expert advisers, etc. The values are updated by the system.
 
 ### [Constants API](https://github.com/marlais/Alveo/wiki/Constants-API)

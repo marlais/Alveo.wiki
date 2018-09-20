@@ -3,6 +3,8 @@
 TBD   
    
 ### [Alveo Maintenance Period](https://github.com/marlais/Alveo/wiki/Alveo-Maintenance-Period)   
+### [Alveo Settings]   
+### [Alveo Toolbars]   
 ### [Adding a New Chart]   
 ### [Adding the Chart Timeframe]   
 ### [Defining Global Variables]   

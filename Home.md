@@ -3,7 +3,7 @@
 ## Table of Contents
 
 ### [Alveo Application Program Interface (API)](https://github.com/marlais/Alveo/wiki/Alveo-Application-Program-Interface-(API))   
-Details about the Alveo coding interface functions.
+Details about the Alveo coding interface.
 
 ### [Alveo and Apiary Funds Rules and Limitations](https://github.com/marlais/Alveo/wiki/Alveo-and-Apiary-Funds-Rules-and-Limitations)   
 Rules and limitations when using Alveo.

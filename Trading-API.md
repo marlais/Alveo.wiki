@@ -209,7 +209,7 @@ protected int OrderSend(string symbol, int cmd, double volume, double price,
 * **stoploss** - Stop loss level
 * **takeprofit** - Take profit level
 * **comment** -  Order comment text. Last part of the comment may be changed by server
-* **magic** - Order magic number. May be used as user defined identifier (0 default)
+* **magic** - Order magic number. Not implemented in Alveo. Alveo always returns a value of zero.
 * **expiration** - Order expiration time (for pending orders only)
 * **arrow_color** - Color of the opening arrow on the chart. If parameter is missing or has CLR_NONE value opening arrow is not drawn on the chart
 

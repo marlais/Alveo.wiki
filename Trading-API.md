@@ -214,7 +214,18 @@ protected int OrderSend(string symbol, int cmd, double volume, double price,
 * **arrow_color** - Color of the opening arrow on the chart. If parameter is missing or has CLR_NONE value opening arrow is not drawn on the chart
 
 #### Returns
-* Number of the ticket assigned to the order by the trade server or -1 if it fails
+* Number of the ticket assigned to the order by the trade server or -1 if it fails   
+   
+#### Example   
+`
+int ticket=OrderSend(Symbol(),OP_BUY,1,price,3,stoploss,takeprofit,"My order",16384,0,clrGreen);
+   if(ticket<0)
+     {
+      Print("OrderSend failed with error #",GetLastError());
+     }
+   else
+      Print("OrderSend placed successfully");
+`
 
 ## OrdersHistoryTotal
 Returns the number of closed orders in the account history loaded into the terminal

@@ -218,13 +218,13 @@ protected int OrderSend(string symbol, int cmd, double volume, double price,
    
 #### Example   
 `
-int ticket=OrderSend(Symbol(),OP_BUY,1,price,3,stoploss,takeprofit,"My order",16384,0,clrGreen);
-   if(ticket<0)
-     {
-      Print("OrderSend failed with error #",GetLastError());
-     }
-   else
-      Print("OrderSend placed successfully");
+int ticket=OrderSend(Symbol(),OP_BUY,1,price,3,stoploss,takeprofit,"My order",16384,0,clrGreen);   
+   if(ticket<0)   
+     {   
+      Print("OrderSend failed with error #",GetLastError());   
+     }   
+   else   
+      Print("OrderSend placed successfully");   
 `
 
 ## OrdersHistoryTotal

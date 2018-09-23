@@ -217,7 +217,7 @@ protected int OrderSend(string symbol, int cmd, double volume, double price,
 * Number of the ticket assigned to the order by the trade server or -1 if it fails   
    
 #### Example   
-`
+```
 int ticket=OrderSend(Symbol(),OP_BUY,1,price,3,stoploss,takeprofit,"My order",16384,0,clrGreen);   
    if(ticket<0)   
      {   
@@ -225,7 +225,7 @@ int ticket=OrderSend(Symbol(),OP_BUY,1,price,3,stoploss,takeprofit,"My order",16
      }   
    else   
       Print("OrderSend placed successfully");   
-`
+```
 
 ## OrdersHistoryTotal
 Returns the number of closed orders in the account history loaded into the terminal

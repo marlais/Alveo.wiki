@@ -201,7 +201,7 @@ protected int OrderSend(string symbol, int cmd, double volume, double price,
   int magic = 0, datetime expiration = null, color arrow_color = default(color))
 ```
 #### Parameters
-* **symbol** -  Symbol for trading
+* **symbol** -  Symbol for trading. Not implmented by Alveo. Should always be null or Symbol().
 * **cmd** - Operation type. It can be any of the Trade operation enumeration
 * **volume** - Number of lots
 * **price** - Order price
@@ -218,7 +218,7 @@ protected int OrderSend(string symbol, int cmd, double volume, double price,
    
 #### Example   
 ```
-int ticket=OrderSend(Symbol(),OP_BUY,1,price,3,stoploss,takeprofit,"My order",16384,0,clrGreen);   
+int ticket=OrderSend(Symbol(),OP_BUY,1,price,3,stoploss,takeprofit,"My order",0,0,Green);   
    if(ticket<0)   
      {   
       Print("OrderSend failed with error #",GetLastError());   

@@ -4,7 +4,7 @@ Some Usage Instructions for the Alveo Platform.
    
 ### [Alveo Maintenance Period](https://github.com/marlais/Alveo/wiki/Alveo-Maintenance-Period)   
 ### [Alveo Settings](https://github.com/marlais/Alveo/wiki/TBD)
-### [Alveo Toolbars](https://github.com/marlais/Alveo/wiki/TBD)
+### [Alveo Toolbars](https://github.com/marlais/Alveo/wiki/Alveo-Toolbars)
 ### [Adding a New Chart](https://github.com/marlais/Alveo/wiki/TBD)
 ### [Changing the Chart Timeframe](https://github.com/marlais/Alveo/wiki/TBD)
 ### [Defining Global Variables](https://github.com/marlais/Alveo/wiki/TBD)

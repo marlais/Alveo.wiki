@@ -197,12 +197,12 @@ protected bool OrderSelect(int index, int select, int pool = MODE_TRADES)
 The main function used to open market or place a pending order
 ```
 protected int OrderSend(string symbol, int cmd, double volume, double price,
-  int slippage, double stoploss, double takeprofit, string comment = default(string),
-  int magic = 0, datetime expiration = null, color arrow_color = default(color))
+  int slippage, double stoploss, double takeprofit, string comment = null,
+  int magic = 0, datetime expiration = null, color arrow_color = null)
 ```
 #### Parameters
 * **symbol** -  Symbol for trading. Not implmented by Alveo. Should always be null or Symbol().
-* **cmd** - Operation type. It can be any of the Trade operation enumeration
+* **cmd** - Trade Operation type. It can be any of the Trade operation enumeration
 * **volume** - Number of lots
 * **price** - Order price
 * **slippage** - Maximum price slippage for buy or sell orders

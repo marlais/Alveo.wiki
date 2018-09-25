@@ -204,15 +204,15 @@ protected int OrderSend(string symbol, int cmd, double volume, double price,
 * **symbol** -  Symbol for trading. Not implmented by Alveo. Should always be null or Symbol().
 * **cmd** - Trade Operation type. It can be any of the Trade operation enumeration.    
     [Trade Operations](https://github.com/marlais/Alveo/wiki/Alveo-Enumerations#trade-operations)
-* **volume** - Number of lots
-* **price** - Order price
-* **slippage** - Maximum price slippage for buy or sell orders
+* **volume** - Number of lots. One standard lot = 1.00. Must be Normalized to 2 decimal places using NormalizeDouble.
+* **price** - Order price for the currency pair. Must be Normalized to Digits decimal places.
+* **slippage** - Maximum price slippage for buy or sell orders.
 * **stoploss** - Stop loss level
 * **takeprofit** - Take profit level
-* **comment** -  Order comment text. Last part of the comment may be changed by server
+* **comment** -  Order comment text. Last part of the comment may be changed by the server
 * **magic** - Order magic number. Not implemented in Alveo. Alveo always returns a value of zero.
 * **expiration** - Order expiration time (for pending orders only)
-* **arrow_color** - Color of the opening arrow on the chart. If parameter is missing or has CLR_NONE value opening arrow is not drawn on the chart
+* **arrow_color** - Color of the opening arrow on the chart. If the parameter is missing or has CLR_NONE value opening arrow is not drawn on the chart
 
 #### Returns
 * Number of the ticket assigned to the order by the trade server or -1 if it fails   

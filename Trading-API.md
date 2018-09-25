@@ -202,7 +202,8 @@ protected int OrderSend(string symbol, int cmd, double volume, double price,
 ```
 #### Parameters
 * **symbol** -  Symbol for trading. Not implmented by Alveo. Should always be null or Symbol().
-* **cmd** - Trade Operation type. It can be any of the Trade operation enumeration
+* **cmd** - Trade Operation type. It can be any of the Trade operation enumeration. 
+    [Trade Operations](https://github.com/marlais/Alveo/wiki/Alveo-Enumerations#trade-operations)
 * **volume** - Number of lots
 * **price** - Order price
 * **slippage** - Maximum price slippage for buy or sell orders

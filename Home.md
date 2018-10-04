@@ -19,3 +19,6 @@ Alveo has some specific implementation details that you need to know when coding
 
 ### [Instructions and Tips](https://github.com/marlais/Alveo/wiki/Instructions-and-Tips-for-building-Expert-Advisors-and-Custom-Indicators-for-Alveo)
 This page has Instructions and Tips for building Expert Advisors and Custom Indicators for Alveo.
+
+### [Alveo Bugs] ()
+Implementation Errors in Alveo.

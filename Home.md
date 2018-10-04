@@ -5,7 +5,7 @@
 ### [Using Alveo](https://github.com/marlais/Alveo/wiki/Using-Alveo)
 TBD   
    
-### [Alveo and Apiary Fund Rules and Limitations](https://github.com/marlais/Alveo/wiki/Using-Alveo)
+### [Alveo and Apiary Fund Rules and Limitations](https://github.com/marlais/Alveo/wiki/Alveo-and-Apiary-Fund-Rules-and-Limitations)
 TBD   
 
 ### [Alveo Application Program Interface (API)](https://github.com/marlais/Alveo/wiki/Alveo-Application-Program-Interface-(API))   

@@ -6,7 +6,7 @@
 TBD   
    
 ### [Alveo and Apiary Fund Rules and Limitations](https://github.com/marlais/Alveo/wiki/Alveo-and-Apiary-Fund-Rules-and-Limitations)
-TBD   
+Details of Alveo and Apiary Fund Rules and Limitations on Trading.
 
 ### [Alveo Application Program Interface (API)](https://github.com/marlais/Alveo/wiki/Alveo-Application-Program-Interface-(API))   
 Details about the Alveo coding interface.

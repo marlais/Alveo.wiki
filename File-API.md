@@ -24,7 +24,7 @@ The File API allows access to several different file operations. Opening, Closin
 [FileWriteString](#filewritestring)  
 
 ## OpenFileMode Constants
-OpenFileMode flags used in the FileOpen function.
+OpenFileMode flags used as mode in the FileOpen function.
 ```cs
 public enum OpenFileMode
     {

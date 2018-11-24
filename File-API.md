@@ -29,7 +29,7 @@ public int FileOpen(string filename, int mode, char delimiter = ';')
 ```
 #### Parameters
 * **filename** - Full path to file
-* **mode** - Open flags combination
+* **mode** - OpenFileMode flag combination
 * **delimiter** - Value to be used as a separator in txt or csv-file (';' default)
 
 #### Returns

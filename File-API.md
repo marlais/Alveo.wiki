@@ -52,8 +52,8 @@ public int FileOpen(string filename, int mode, char delimiter = ';')
 #### Example
 ```cs
 string path = "myFile.txt";
-int filehandle=FileOpen(path, FILE_WRITE);
-if (handle != INVALID_HANDLE) ...
+int filehandle=FileOpen(path, OpenFileMode.FILE_WRITE);
+if (filehandle != INVALID_HANDLE) ...
 ```
 ## FileClose
 Close the file previously opened by FileOpen()

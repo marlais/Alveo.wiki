@@ -34,7 +34,7 @@ public int FileOpen(string filename, int mode, char delimiter = ';')
 
 #### Returns
 * If a file has been opened successfully, the function returns the file handle, which is then used to access the file data. In case of failure returns INVALID_HANDLE (-1).
-* If the file is Open or does not exist, then INVALID_HANDLE will be returned.
+* If the file is already Open or does not exist, then INVALID_HANDLE will be returned.
 
 #### Example
 ```cs

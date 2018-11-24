@@ -51,7 +51,9 @@ public int FileOpen(string filename, int mode, char delimiter = ';')
 
 #### Example
 ```cs
-int filehandle=FileOpen(filename, FILE_WRITE);
+string path = "myFile.txt";
+int filehandle=FileOpen(path, FILE_WRITE);
+if (handle != INVALID_HANDLE) ...
 ```
 ## FileClose
 Close the file previously opened by FileOpen()

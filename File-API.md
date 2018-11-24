@@ -23,6 +23,17 @@ The File API allows access to several different file operations. Opening, Closin
 [FileWriteInteger](#filewriteinteger)  
 [FileWriteString](#filewritestring)  
 
+## OpenFileMode Constants
+OpenFileMode flags used in the FileOpen function.
+```cs
+public enum OpenFileMode
+    {
+        FILE_BIN = 2,
+        FILE_CSV = 4,
+        FILE_READ = 8,
+        FILE_WRITE = 16
+    }
+```
 ## FileOpen
 The function opens the file with the specified name and flag
 ```cs

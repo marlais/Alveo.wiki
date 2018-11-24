@@ -38,10 +38,10 @@ public enum OpenFileMode
 ## FileOpen
 The function opens the file with the specified name and flag
 ```cs
-public int FileOpen(string filename, int mode, char delimiter = ';')
+public int FileOpen(string filepath, int mode, char delimiter = ';')
 ```
 #### Parameters
-* **filename** - Full path to file
+* **filepath** - Full path to file
 * **mode** - OpenFileMode flag combination
 * **delimiter** - Value to be used as a separator in txt or csv-file (';' default)
 
@@ -66,10 +66,10 @@ public void FileClose(int handle)
 ## FileDelete
 Deletes the specified file in a local folder of the client terminal
 ```cs
-protected void FileDelete(string filename)
+protected void FileDelete(string filepath)
 ```
 #### Parameters
-* **filename** - Full path to file
+* **filepath** - Full path to file
 
 ## FileFlush
 Writes to a disk all data remaining in the input/output file buffer
@@ -93,10 +93,10 @@ protected bool FileIsEnding(int handle)
 ## FileOpenHistory
 Opens file in the current history directory (terminal_directory\history\server_name) or in its subfolders
 ```cs
-protected int FileOpenHistory(string filename, int mode, char delimiter = ';')
+protected int FileOpenHistory(string filepath, int mode, char delimiter = ';')
 ```
 #### Parameters
-* **filename** - File name
+* **filepath** - File path
 * **mode** - Open flags combination
 * **delimiter** - Value to be used as a separator in txt or csv-file (';' default)
 
